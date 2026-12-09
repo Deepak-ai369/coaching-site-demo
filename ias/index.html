@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Academy — IAS and defence coaching template</title>
+<meta name="description" content="A one-page website template for a coaching institute. Demo, not a real institute.">
+<style>
+  :root{
+    --ink:#1c1a19; --ink2:#5c5754; --line:#e8e5e2; --bg:#ffffff; --soft:#f7f4f1;
+    --brand:#1f6f5c; --brand-soft:#eaf4f0; --accent:#c8531f;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  a{color:inherit}
+  img{max-width:100%}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  .demo{background:#1c1a19;color:#fff;font-size:13px;text-align:center;padding:8px 20px;letter-spacing:.01em}
+  .demo b{color:#ffd9a8}
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em}
+  .mark{width:34px;height:34px;border-radius:9px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:15px}
+  .brand small{display:block;font-weight:400;color:var(--ink2);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid transparent;font-weight:600;text-decoration:none;font-size:15px}
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-wa{background:#1faa55;color:#fff}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+  .hero{padding:40px 0 32px;background:linear-gradient(180deg,var(--brand-soft),#fff)}
+  .hero h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px;max-width:20ch}
+  .hero p{margin:0 0 22px;color:var(--ink2);max-width:46ch;font-size:17px}
+  .hero .row{display:flex;flex-wrap:wrap;gap:10px}
+  .pill{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--brand);font-weight:600;margin-bottom:14px}
+  section{padding:36px 0;border-top:1px solid var(--line)}
+  h2{font-size:22px;letter-spacing:-.01em;margin:0 0 6px}
+  .sub{color:var(--ink2);margin:0 0 20px;font-size:15px}
+  .cards{display:grid;gap:12px}
+  @media(min-width:700px){.cards{grid-template-columns:1fr 1fr}}
+  .card{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff}
+  .card h3{margin:0 0 4px;font-size:17px}
+  .card p{margin:0 0 10px;color:var(--ink2);font-size:14px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--ink2)}
+  .meta span{background:var(--soft);border-radius:6px;padding:4px 8px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+  .stat{background:var(--soft);border-radius:14px;padding:16px 8px}
+  .stat b{display:block;font-size:24px;letter-spacing:-.02em;color:var(--brand)}
+  .stat span{font-size:12px;color:var(--ink2)}
+  ul.why{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  ul.why li{display:flex;gap:12px;align-items:flex-start}
+  .tick{flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:13px;font-weight:700;margin-top:2px}
+  ul.why b{display:block}
+  ul.why span{color:var(--ink2);font-size:14px}
+  .contact{display:grid;gap:16px}
+  @media(min-width:700px){.contact{grid-template-columns:1.1fr .9fr}}
+  .contact .line{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .contact .line:last-child{border:0}
+  .contact .line b{min-width:78px;font-weight:600;color:var(--ink2);font-size:13px;text-transform:uppercase;letter-spacing:.04em;padding-top:2px}
+  .note{background:var(--soft);border-left:3px solid var(--accent);padding:12px 14px;border-radius:0 10px 10px 0;font-size:14px;color:var(--ink2)}
+  footer{padding:26px 0 40px;color:var(--ink2);font-size:13px;border-top:1px solid var(--line)}
+  footer a{color:var(--brand);text-decoration:none;font-weight:600}
+  .stickybar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 14px;background:rgba(255,255,255,.96);border-top:1px solid var(--line);z-index:30}
+  .stickybar .btn{flex:1}
+  body{padding-bottom:70px}
+  @media(min-width:700px){.stickybar{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+<div class="demo">Demo template, not a real institute. <b>Every word and number here is a placeholder</b> until it is swapped for the real thing.</div>
+
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <div class="brand"><span class="mark">YA</span><span>Your Academy<small>Coaching, Haldwani</small></span></div>
+      <a class="btn btn-ghost" href="tel:+919000000000">Call</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="pill">Admissions open</span>
+    <h1>IAS, PCS aur defence ki taiyari, ek hi jagah.</h1>
+    <p>UPSC, State PCS, SSC and NDA/CDS. Batches of 20, weekly answer writing, and a mentor you can call.</p>
+    <div class="row">
+      <a class="btn btn-wa" href="https://wa.me/919000000000?text=Hi%2C%20I%20want%20to%20know%20about%20admissions">Ask on WhatsApp</a>
+      <a class="btn btn-primary" href="tel:+919000000000">Call now</a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Courses and batches</h2>
+    <p class="sub">Fees, timings and batch size for each course. Edit these four lines and the page is yours.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>UPSC foundation</h3>
+        <p>Two-year foundation: polity, history, geography, current affairs, with weekly answer writing.</p>
+        <div class="meta"><span>Mon to Sat</span><span>7 to 9 AM</span><span>20 seats</span></div>
+      </div>
+      <div class="card">
+        <h3>State PCS</h3>
+        <p>Prelims and mains, Uttarakhand specific syllabus, one test every Sunday.</p>
+        <div class="meta"><span>Mon to Sat</span><span>4 to 6 PM</span><span>20 seats</span></div>
+      </div>
+      <div class="card">
+        <h3>SSC and Bank</h3>
+        <p>Quant, reasoning, English and current affairs, with a mock test every week.</p>
+        <div class="meta"><span>Mon to Sat</span><span>6 to 8 PM</span><span>25 seats</span></div>
+      </div>
+      <div class="card">
+        <h3>NDA and CDS</h3>
+        <p>Written exam plus SSB interview guidance, physical preparation on Sundays.</p>
+        <div class="meta"><span>Mon to Sat</span><span>5 to 7 AM</span><span>15 seats</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Results</h2>
+    <p class="sub">Only put numbers here that you can show a parent.</p>
+    <div class="stats">
+      <div class="stat"><b>00</b><span>students in 2026</span></div>
+      <div class="stat"><b>00%</b><span>scored above 80</span></div>
+      <div class="stat"><b>00</b><span>years teaching</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Why students choose us</h2>
+    <ul class="why">
+      <li><span class="tick">1</span><span><b>Batches of 20, not 60</b><span>Every student gets asked a question every class.</span></span></li>
+      <li><span class="tick">2</span><span><b>Answer writing every week</b><span>Checked copies back on WhatsApp the same evening.</span></span></li>
+      <li><span class="tick">3</span><span><b>Doubt clearing after class</b><span>One hour every day, no extra fee.</span></span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Visit or call</h2>
+    <p class="sub">We are open Monday to Saturday, 9 AM to 8 PM.</p>
+    <div class="contact">
+      <div>
+        <div class="line"><b>Address</b><span>[Shop number, street], Haldwani, Uttarakhand 263139</span></div>
+        <div class="line"><b>Phone</b><span><a href="tel:+919000000000">+91 90000 00000</a></span></div>
+        <div class="line"><b>WhatsApp</b><span><a href="https://wa.me/919000000000">Message us</a></span></div>
+        <div class="line"><b>Timings</b><span>Mon to Sat, 9 AM to 8 PM</span></div>
+      </div>
+      <div class="note">On the real site this column becomes the Google Map of the institute, so a parent can tap once and get directions.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Demo template built by <a href="https://github.com/Deepak-ai369">Deepak Adhikari</a>. Not affiliated with any institute. Name, fees, results and contact details are placeholders.
+  </div>
+</footer>
+
+<div class="stickybar">
+  <a class="btn btn-wa" href="https://wa.me/919000000000?text=Hi%2C%20I%20want%20to%20know%20about%20admissions">WhatsApp</a>
+  <a class="btn btn-primary" href="tel:+919000000000">Call</a>
+</div>
+</body>
+</html>
